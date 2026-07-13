@@ -6,3 +6,4 @@ version_provider = "scm"
 update_changelog_on_bump = true
 major_version_zero = true
 change_type_map = { "feat" = "Features", "fix" = "Bug Fixes", "docs" = "Documentation", "chore" = "Chores" }
+changelog_pattern = "^(feat|fix|docs|chore|refactor|perf|style|test|build|ci)(\\(.+\\))?(!)?:"

@@ -13,7 +13,7 @@
 
 ## v0.1.0 (2026-07-13)
 
-### Feat
+### Features
 
 - 1-5 python module
 - 1-4 python module
