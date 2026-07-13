@@ -1,3 +1,10 @@
+## v0.3.0 (2026-07-13)
+
+### Features
+
+- Develope 3-2.py
+- develope 3-1.py
+
 ## v0.2.1 (2026-07-13)
 
 ### Bug Fixes
